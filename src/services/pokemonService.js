@@ -202,3 +202,5 @@ export const getPokemonByType = async (
     hasPrevPage: page > 1
   };
 };
+
+// comment na human na jud nako kapoya

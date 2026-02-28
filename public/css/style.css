@@ -43,15 +43,6 @@ body {
 }
 
 
-
-
-
-
-
-
-
-
-
 /* Pokedex Container */
 .pokedex-container {
     max-width: 1400px;
@@ -67,14 +58,6 @@ body {
     padding: 30px;
     background: var(--pokedex-cream);
 }
-
-
-
-
-
-
-
-
 
 
 
@@ -535,3 +518,5 @@ body {
     text-transform: uppercase;
     color: white;
 }
+
+/* testing 11 */

@@ -1,7 +1,7 @@
 import dotenv from 'dotenv';
 
 // Load environment variables from .env file
-// comment
+// comment 2
 dotenv.config();
 
 export const config = {

@@ -7,5 +7,3 @@ const router = Router();
 router.use('/', pokemonRoutes);
 
 export default router;
-
-// i get mo yarn
